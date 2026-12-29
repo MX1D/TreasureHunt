@@ -1,0 +1,10 @@
+name: TreasureHunt
+version: '${version}'
+main: net.mx1d.treasurehunt.TreasureHunt
+api-version: '26.4'
+author: MX1D
+description: Hide treasures in blocks that every player can find once
+permissions:
+  treasurehunt.admin:
+    description: Create, view and delete treasures
+    default: op

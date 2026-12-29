@@ -1,0 +1,77 @@
+mysql:
+  host: "localhost"
+  port: 3306
+  database: "treasurehunt"
+  username: "root"
+  password: ""
+
+messages:
+  found: "<green>You found the treasure <white><id></white>!"
+  already_found: "<yellow>You already found this treasure."
+  gone: "<red>This treasure no longer exists."
+  claim_failed: "<red>That did not work, please click the treasure again."
+  reward_failed: "<red>Something is wrong with this treasure, please tell the staff."
+
+  click_block: "<yellow>Click the block that should become <white><id></white>. <red><click:run_command:'/treasure cancel'>[Cancel]</click>"
+  created: "<green>Saved <white><id></white> at <white><x>, <y>, <z></white> in <white><world></white>."
+  deleted: "<green>Deleted <white><id></white>."
+  cancelled: "<yellow>You are no longer picking a block."
+  nothing_to_cancel: "<red>You are not picking a block."
+
+  id_taken: "<red>There is already a treasure called <white><id></white>."
+  id_too_long: "<red>An id can't be longer than <max> characters."
+  block_taken: "<red>That block already is a treasure."
+  unknown_treasure: "<red>There is no treasure called <white><id></white>."
+  players_only: "<red>Only players can do that."
+  database_error: "<red>The database did not answer, look at the console."
+
+  list:
+    empty: "<yellow>There are no treasures yet."
+    header: "<gold><bold>Treasures</bold> <gray>(<amount>)"
+    line: "<hover:show_text:'<gray>Runs <white><command>'><yellow><id></yellow> <gray>- <world> <x>, <y>, <z></hover>"
+  completed:
+    empty: "<yellow>Nobody found <white><id></white> yet."
+    header: "<gold><bold>Players who found <id></bold> <gray>(<amount>)"
+    line: "<white><players>"
+  page: "<gray>Page <page> of <pages>"
+
+menu:
+  title: "Treasures"
+  filler: BLACK_STAINED_GLASS_PANE
+  treasure:
+    material: CHEST
+    name: "<yellow><bold><id>"
+    lore:
+      - "<gray>World: <white><world>"
+      - "<gray>Position: <white><x>, <y>, <z>"
+      - "<gray>Players who found it: <white><finders>"
+      - ""
+      - "<gray>Command:"
+      - "<white><command>"
+    hint:
+      - ""
+      - "<red>Click to delete"
+  previous:
+    material: ARROW
+    name: "<yellow>Previous page"
+    lore:
+      - "<gray>Go to page <page>"
+  next:
+    material: ARROW
+    name: "<yellow>Next page"
+    lore:
+      - "<gray>Go to page <page>"
+  close:
+    material: BARRIER
+    name: "<red>Close"
+    lore: []
+  delete:
+    material: RED_CONCRETE
+    name: "<red>Delete <id>"
+    lore:
+      - "<gray>This can't be undone."
+  cancel:
+    material: LIME_CONCRETE
+    name: "<green>Keep it"
+    lore:
+      - "<gray>Back to the treasures"
